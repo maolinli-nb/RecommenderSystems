@@ -1,17 +1,17 @@
 # A library of Recommender Systems
 This repository provides a summary of our research on Recommender Systems.
 It includes our code base on different recommendation topics, a comprehensive 
-reading list and a set of bechmark data sets.
+reading list and a set of benchmark data sets.
 
 ## Code Base
 Currently, we are interested in sequential recommendation, feature-based 
 recommendation and social recommendation.
 
-### *Sequential Recommedation*
+### *Sequential Recommendation*
 Since users' interests are naturally dynamic, modeling users' sequential behaviors 
 can learn contextual representations of users' current interests and therefore provide 
 more accurate recommendations. In this project, we include some state-of-the-art 
-sequential recommenders that empoly advanced sequence modeling techniques, such as 
+sequential recommenders that employ advanced sequence modeling techniques, such as 
 Markov Chains (MCs), Recurrent Neural Networks (RNNs), Temporal Convolutional Neural
 Networks (TCN) and Self-attentive Neural Networks (Transformer). 
 
@@ -22,10 +22,10 @@ For CTR prediction, a core task is
 to learn (high-order) feature interactions because feature combinations are usually
 powerful indicators for prediction. However, enumerating all the possible high-order 
 features will exponentially increase the dimension of data, leading to a more serious 
-problem of model overfitting. In this work, we propose to learn low-dimentional 
+problem of model overfitting. In this work, we propose to learn low-dimensional 
 representations of combinatorial features with self-attention mechanism, by which 
 feature interactions are automatically implemented. Quantitative results show that 
-our model have good prediction performance as well as satisfactory efficiency.
+our model has good prediction performance as well as satisfactory efficiency.
 
 ### *Social recommendation*
 Online social communities are an essential part of today's online experience. What we do
@@ -34,7 +34,7 @@ In this project, we study the social influences in session-based recommendations
 simultaneously model users' dynamic interests and context-dependent social influences.
 First, we model users' dynamic interests with recurrent neural networks. 
 In order to model context-dependent social influences, we propose to employ attention-based
-graph convolutional neural networks to differentiate friends' dynamic infuences in different 
+graph convolutional neural networks to differentiate friends' dynamic influences in different 
 behavior sessions.
 
 ## Reading List
